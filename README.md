@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi there, I'm Happison Duri 👋
 
-<!--
-**Happison776/Happison776** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web Developer from Zimbabwe — I build websites and games that real people use.
 
-Here are some ideas to get you started:
+🚀 What I Build
+- Websites for schools, shops & businesses
+- Interactive games — like Mist Cash
+- Portfolio & business sites with WhatsApp + payments
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Skills
+HTML | CSS | JavaScript | GitHub Pages
+
+📌 Featured Projects
+- 🎮 Mist Cash Game — Play it here: https://happison776.github.io/mount-nyanga-mist-cash/
+- 🏫 Trinity Academy Website
+- 💼 Duri Websites / Duri Digitals
+
+📫 Contact Me
+- GitHub: https://github.com/Happison776
+- WhatsApp: Message me for websites & projects
+
+Currently learning React to build even bigger apps.
